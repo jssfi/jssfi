@@ -1,1 +1,2 @@
-Hello! I'm a student trying to learn how to code something other than python :)
+Hello,
+This profile mainly has my public mini-projects that were created for my own use with AI.
